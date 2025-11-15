@@ -1,0 +1,164 @@
+<!DOCTYPE html> 
+<html lang="en"> 
+<head> 
+<meta charset="UTF-8"> 
+<meta name="viewport" content="width=device-width, initial-scale=1.0"> 
+<title>Advanced Positioning Task</title> 
+<style> 
+body {
+  margin: 0;
+  font-family: sans-serif;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding: 20px;
+}
+/* Staticи */
+.box-static {
+  background-color: lightblue;
+  width: 90px;
+  height: 90px;
+  display: flex;
+  align-items: flex-start;
+  justify-content: flex-start;
+  position: static;
+}
+/* Z-index  */
+
+.box-zindex-1 {
+  background-color: rgb(138, 81, 81);
+  width: 120px;
+  height: 120px;
+  position: absolute;
+  display: flex;
+  top:60px;
+  left: 180px;
+  z-index: 5;
+}
+.box-zindex-2 {
+  background-color: teal;
+  width: 120px;
+  height: 120px;
+  position: absolute;
+  display: flex;
+  top: 90px;
+  left: 250px;
+  z-index: 4;
+}
+/* Relativы */
+.box-relative-1 {
+  background-color: lightgreen;
+  width: 100px;
+  height: 100px;
+  position: relative;
+  top: 10px;
+  left: 20px;
+  display: flex;
+  align-items: flex-start;
+  justify-content: flex-start;
+}
+.box-relative-2 {
+  background-color: pink;
+  width: 120px;
+  height: 120px;
+  position: relative;
+  top: -30px;
+  left: 25px;
+  display: flex;
+  align-items: flex-start;
+  justify-content: flex-start;
+}
+/* Absolutы */
+.container {
+  position: relative;
+  width: 300px;
+  height: 300px;
+  background-color: lightgray;
+  display: flex;
+  justify-content: flex-start;
+  align-items: flex-start;
+}
+.box-absolute-1 {
+  background-color: orange;
+  width: 100px;
+  height: 100px;
+  position: absolute;
+  top: 30px;
+  left: 30px;
+  z-index: 3;
+  display: flex;
+  align-items: flex-start;
+  justify-content: flex-start;
+}
+.box-absolute-2 {
+  background-color: rgb(165, 165, 214);
+  width: 120px;
+  height: 120px;
+  position: absolute;
+  top: 60px;
+  left: 50px;
+  z-index: 2;
+  display: flex;
+  align-items: flex-start;
+  justify-content: flex-start;
+}
+.box-absolute-3 {
+  background-color: purple;
+  width: 150px;
+  height: 150px;
+  position: absolute;
+  top: 110px;
+  left: 90px;
+  z-index: 1;
+  display: flex;
+  align-items: flex-start;
+  justify-content: flex-start;
+}
+/* Fixы */
+.box-fixed-1 {
+  background-color: yellow;
+  width: 100px;
+  height: 100px;
+  position: fixed;
+  top: 0;
+  right: 0;
+  display: flex;
+  align-items: flex-start;
+  justify-content: flex-start;
+}
+.box-fixed-2 {
+  background-color: darkorange;
+  width: 100px;
+  height: 100px;
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  display: flex;
+  align-items: flex-start;
+  justify-content: flex-start;
+}
+</style> 
+</head> 
+<body>  
+<!-- Static positioned boxes --> 
+<div class="box-static">Static</div> 
+<div class="box-static">Static</div>
+
+<div class="zindex-wrapper">
+  <div class="box-zindex-1">Z-Index 5</div> 
+  <div class="box-zindex-2">Z-Index 4</div>
+</div> 
+<!-- Relative positioned boxes --> 
+<div class="box-relative-1">Relative 1</div> 
+<div class="box-relative-2">Relative 2</div> 
+<!-- Container with absolute positioned boxes inside --> 
+<div class="container"> 
+<div class="box-absolute-1">Absolute 1</div> 
+<div class="box-absolute-2">Absolute 2</div> 
+<div class="box-absolute-3">Absolute 3</div> 
+</div> 
+<!-- Fixed positioned boxes -->
+<div class="box-fixed-1">Fixed Top-Right</div>
+<div class="box-fixed-2">Fixed Bottom-Left</div>
+</body>
+</html>
